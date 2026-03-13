@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/player.tsx","./src/pages/albums.tsx","./src/pages/callback.tsx","./src/pages/landing.tsx","./src/spotify/api.ts","./src/spotify/auth.ts"],"version":"5.9.3"}
